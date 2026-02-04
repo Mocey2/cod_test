@@ -1,1 +1,14 @@
 /venv
+__pycache__/
+*.py[cod]
+*.pyo
+.coverage
+htmlcov/
+.pytest_cache/
+db.sqlite3
+media/
+staticfiles/
+*.log
+rapport_locust*.html
+.env
+.env.local
